@@ -1,0 +1,12 @@
+torch>=2.0.0
+transformers>=4.38.0
+datasets>=2.18.0
+pandas>=2.0.0
+numpy>=1.24.0
+tqdm>=4.65.0
+sentencepiece>=0.1.99   # required by T5 and PEGASUS tokenizers
+nltk>=3.8.0
+
+# EASSE must be installed manually (not on PyPI):
+# git clone https://github.com/feralvam/easse.git
+# cd easse && pip install -e .
