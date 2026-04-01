@@ -1,0 +1,16 @@
+# Model checkpoints (can be huge)
+output/
+*.pt
+*.bin
+*.safetensors
+
+# EASSE clone
+easse/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Jupyter
+.ipynb_checkpoints/
